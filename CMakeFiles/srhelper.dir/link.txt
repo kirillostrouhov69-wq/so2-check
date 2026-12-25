@@ -1,0 +1,1 @@
+/data/data/com.termux/files/usr/bin/c++ -O2 -g -DNDEBUG -Xlinker --dependency-file=CMakeFiles/srhelper.dir/link.d CMakeFiles/srhelper.dir/srhelper.cpp.o -o srhelper

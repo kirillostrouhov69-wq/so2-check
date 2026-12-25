@@ -1,0 +1,3 @@
+/data/data/com.termux/files/home/srhelper/CMakeFiles/srhelper.dir
+/data/data/com.termux/files/home/srhelper/CMakeFiles/edit_cache.dir
+/data/data/com.termux/files/home/srhelper/CMakeFiles/rebuild_cache.dir
